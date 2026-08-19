@@ -4,7 +4,7 @@ import { Navbar } from './Navbar';
 
 export const Header = () => {
   return (
-    <div
+    <header
       className={classNames([
         'fixed top-0 inset-x-0',
         'h-12 md:h-20',
@@ -15,6 +15,6 @@ export const Header = () => {
     >
       <Brand />
       <Navbar />
-    </div>
+    </header>
   );
 };
