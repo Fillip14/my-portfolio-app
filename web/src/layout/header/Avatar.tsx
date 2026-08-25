@@ -9,7 +9,7 @@ export const Avatar = () => {
         'shrink-0',
         'overflow-hidden rounded-full border-2 border-olive-700 outline-olive-700 ',
         'mt-4 size-16 outline-4',
-        'md:mt-9 md:size-28 md:outline-12',
+        'md:mt-6 md:size-26 md:outline-10',
         'focus-visible:border-white',
       ])}
     >
